@@ -1,0 +1,30 @@
+% Jahr und Buchwerte am Quartalsende in Millionen Euro.
+\newcommand{\Vorratsdaten}[1]{%
+    #1{2023}{35165}{35466}{36525}{33741}{6}%
+    #1{2024}{37656}{39477}{40698}{37745}{6}%
+    #1{2025}{41530}{43471}{44184}{41676}{5}%
+    #1{2026}{46922}{48620}{}{}{}%
+}
+
+\newcommand{\Vorratszelle}[3]{%
+    \ifblank{#1}{--}{\pgfmathprintnumber[1000 sep={.}]{#1}~\cite[S.~#2]{#3}}%
+}
+
+\newcommand{\Vorratszeile}[6]{%
+    #1 & \Vorratszelle{#2}{4}{airbus_q1_#1} & \Vorratszelle{#3}{7}{airbus_h1_#1}
+       & \Vorratszelle{#4}{4}{airbus_9m_#1}
+       & \Vorratszelle{#5}{#6}{airbus_financial_statements_#1} \\
+}
+
+\newcommand{\Vorratstabelle}{%
+    \captionof{table}{Buchwert der Konzernvorräte am Quartalsende in Millionen Euro}
+    \label{tab: konzernvorraete}
+    {\small\centering
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+        \toprule
+        Jahr & 31. März & 30. Juni & 30. September & 31. Dezember \\
+        \midrule
+        \Vorratsdaten{\Vorratszeile}
+        \bottomrule
+    \end{tabular*}\par}
+}

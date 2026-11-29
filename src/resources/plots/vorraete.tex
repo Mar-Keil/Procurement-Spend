@@ -1,0 +1,27 @@
+\centering
+\begin{tikzpicture}[x=.062\linewidth,y=.21cm,font=\footnotesize]
+    \node[anchor=south west] at (.5,18) {Milliarden Euro};
+    \foreach \wert in {32,36,40,44,48} {
+        \draw[gray!30] (.5,\wert-32) -- (14.5,\wert-32);
+        \node[left] at (.5,\wert-32) {\wert};
+    }
+    \newcommand{\ZeichneVorratsjahr}[6]{%
+        \foreach \bestand [count=\quartal] in {#2,#3,#4,#5} {
+            \ifx\bestand\empty\else
+                \pgfmathtruncatemacro{\indexwert}{(#1-2023)*4+\quartal}
+                \coordinate (punkt-\indexwert) at (\indexwert,{\fpeval{\bestand/1000-32}});
+                \ifnum\indexwert>1
+                    \draw[teal!75!black,thick]
+                        (punkt-\inteval{\indexwert-1}) -- (punkt-\indexwert);
+                \fi
+                \fill[teal!75!black] (punkt-\indexwert) circle (1.7pt);
+                \node[below] at (\indexwert,0) {\quartal};
+            \fi
+        }
+        \node[below=4mm] at ({(#1-2023)*4+(1+\ifblank{#4}{2}{4})/2},0) {#1};
+    }
+    \Vorratsdaten{\ZeichneVorratsjahr}
+\end{tikzpicture}
+\captionof{figure}[Vorräte des Airbus-Konzerns]{Vorräte des Airbus-Konzerns am Quartalsende.
+    Daten aus Tabelle~\ref{tab: konzernvorraete}.}
+\label{fig: konzernvorraete}

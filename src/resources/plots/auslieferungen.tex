@@ -1,0 +1,39 @@
+\centering
+\begin{tikzpicture}[x=.062\linewidth,y=.005cm,font=\footnotesize,
+    quartalsbalken/.style={fill=blue!25!gray},
+    kumuliert/.style={teal!75!black,thick},
+    jahresziel/.style={black,densely dashed,thick}]
+    \node[anchor=south west] at (.5,940) {Verkehrsflugzeuge in Stück};
+    \foreach \wert in {0,200,400,600,800} {
+        \draw[gray!30] (.5,\wert) -- (14.5,\wert);
+        \node[left] at (.5,\wert) {\wert};
+    }
+    \newcommand{\ZeichneLieferjahr}[6]{%
+        \begin{scope}[shift={({(#1-2023)*4},0)}]
+            \def\letztesQuartal{\ifblank{#5}{2}{4}}
+            \draw[jahresziel] (.55,#2) -- ({\letztesQuartal+.45},#2);
+            \foreach \summe [count=\quartal,remember=\summe as \vorwert (initially 0)] in {#3,#4,#5,#6} {
+                \ifx\summe\empty\else
+                    \fill[quartalsbalken] (\quartal-.23,0) rectangle (\quartal+.23,\summe-\vorwert);
+                    \ifnum\quartal>1
+                        \draw[kumuliert] (\quartal-1,\vorwert) -- (\quartal,\summe);
+                    \fi
+                    \fill[teal!75!black] (\quartal,\summe) circle (1.7pt);
+                    \node[below] at (\quartal,0) {\quartal};
+                \fi
+            }
+            \node[below=4mm] at ({(1+\letztesQuartal)/2},0) {#1};
+        \end{scope}
+    }
+    \Auslieferungsdaten{\ZeichneLieferjahr}
+    \fill[quartalsbalken] (.7,-285) rectangle (1.2,-253);
+    \node[right] at (1.2,-269) {Im Quartal};
+    \draw[kumuliert] (4.5,-269) -- (5.2,-269);
+    \fill[teal!75!black] (4.85,-269) circle (1.7pt);
+    \node[right] at (5.2,-269) {Seit Januar};
+    \draw[jahresziel] (8.5,-269) -- (9.2,-269);
+    \node[right] at (9.2,-269) {Ursprüngliches Jahresziel};
+\end{tikzpicture}
+\captionof{figure}[Auslieferungen von Airbus-Verkehrsflugzeugen]{Auslieferungen von Verkehrsflugzeugen
+    im Vergleich zum ursprünglichen Jahresziel. Daten aus Tabelle~\ref{tab: verkehrsflugzeugauslieferungen}.}
+\label{fig: verkehrsflugzeugauslieferungen}

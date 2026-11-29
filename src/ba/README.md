@@ -7,7 +7,7 @@ Wie lassen sich die verfügbaren Beschaffungsdaten für eine Prognose der monatl
 aufbereiten, welche Einflussgrößen verbessern die Prognose und welchen Nutzen hat sie für die
 Liquiditätsplanung bei Airbus Aerostructures?
 
-Die [Transferleistung](../TL/README.md) begründet die betriebliche Relevanz der Analyse. Die Bachelorarbeit
+Die [Transferleistung](../tl/README.md) begründet die betriebliche Relevanz der Analyse. Die Bachelorarbeit
 untersucht diese Fragen empirisch für den betrachteten Einkaufsbereich. Erste Daten wurden bereits
 zusammengetragen.
 
@@ -67,4 +67,4 @@ rechtzeitig erkennen lässt und welche Beträge bereits durch Belege gestützt s
   [Lehrbuch](https://otexts.com/fpp3/toolbox.html#seasonal-na%C3%AFve-method) ·
   [Vergleichsstudie](https://proceedings.mlr.press/v202/saad23a/saad23a.pdf#page=7)
 
-Die LaTeX-Builddateien liegen im Ordner `out/BA` im Projektstamm.
+Die LaTeX-Builddateien liegen im Ordner `out/ba` im Projektstamm.

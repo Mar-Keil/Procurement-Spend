@@ -28,16 +28,21 @@
 }
 \makeatother
 \usepackage{array}
+\usepackage{booktabs}
+\usepackage{tikz}
 \usepackage{caption}
 \usepackage[backend=bibtex,citestyle=ieee]{biblatex}
 \usepackage{color}
-\addbibresource{resources/quellenverzeichnis.bib}
+\addbibresource{quellenverzeichnis.bib}
+
+\input{../resources/tables/vorraete}
+\input{../resources/tables/auslieferungen}
 
 \pagestyle{fancy}
 \fancyhf{}
 \setlength\headheight{60.0pt}
 \renewcommand{\headrulewidth}{0pt}
-\chead{\includegraphics[width=\textwidth]{resources/pictures/header.png}}
+\chead{\includegraphics[width=\textwidth]{../resources/pictures/header.png}}
 \cfoot{\thepage}
 
 \newcounter{romanbeginningend}

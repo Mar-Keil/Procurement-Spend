@@ -1,6 +1,6 @@
 TEXBIN ?= /Library/TeX/texbin
 MAIN ?= main
-BUILD_DIR ?= ../../out/TL
+BUILD_DIR ?= ../../out/tl
 
 .PHONY: all pdf clean distclean
 
@@ -9,7 +9,7 @@ all: pdf
 pdf:
 	mkdir -p $(BUILD_DIR)
 	$(TEXBIN)/pdflatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD_DIR) $(MAIN).tex
-	cd $(BUILD_DIR) && BIBINPUTS=.:$(CURDIR):$(CURDIR)/resources: $(TEXBIN)/bibtex $(MAIN)
+	cd $(BUILD_DIR) && BIBINPUTS=.:$(CURDIR):$(CURDIR)/../resources: $(TEXBIN)/bibtex $(MAIN)
 	$(TEXBIN)/pdflatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD_DIR) $(MAIN).tex
 	$(TEXBIN)/pdflatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD_DIR) $(MAIN).tex
 

@@ -1,5 +1,5 @@
 out/
-src/TL/build/
+src/tl/build/
 
 /run-latex-tl-mac.sh
 /run-latex-ba-mac.sh

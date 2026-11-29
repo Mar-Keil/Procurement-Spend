@@ -1,7 +1,7 @@
 # Procurement-Spend
 
-- [Transferleistung](TL/README.md) – Bedeutung der Procurement-Spend-Analyse für Einkauf, Produktion und Liquiditätsplanung bei Airbus Aerostructures
-- [Bachelorarbeit](BA/README.md) – Datenaufbereitung, Prognose monatlicher Lieferantenzahlungen und Planungsnutzen bei Airbus Aerostructures
+- [Transferleistung](tl/README.md) – Bedeutung der Procurement-Spend-Analyse für Einkauf, Produktion und Liquiditätsplanung bei Airbus Aerostructures
+- [Bachelorarbeit](ba/README.md) – Datenaufbereitung, Prognose monatlicher Lieferantenzahlungen und Planungsnutzen bei Airbus Aerostructures
 
 Mit den lokalen macOS-Skripten lässt sich jede Arbeit aus dem Projektstamm bauen und öffnen:
 
@@ -11,5 +11,5 @@ Mit den lokalen macOS-Skripten lässt sich jede Arbeit aus dem Projektstamm baue
 ```
 
 Die Skripte sind in Git ignoriert. In einem frischen Checkout funktioniert der Build aus dem Projektstamm
-mit `latexmk -cd -pdf src/TL/main.tex` bzw. `latexmk -cd -pdf src/BA/main.tex`.
-Die erzeugten PDFs liegen unter `out/TL/main.pdf` und `out/BA/main.pdf`.
+mit `(cd src/tl && latexmk -pdf main.tex)` bzw. `(cd src/ba && latexmk -pdf main.tex)`.
+Die erzeugten PDFs liegen unter `out/tl/main.pdf` und `out/ba/main.pdf`.
