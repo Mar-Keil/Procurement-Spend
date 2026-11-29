@@ -1,0 +1,88 @@
+\documentclass[12pt,bibtotoc]{article}
+\usepackage[table]{xcolor}
+\usepackage[english,main=ngerman]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,lmargin=2cm,rmargin=2cm,tmargin=2cm,bmargin=3cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.30}
+\usepackage{graphicx}
+\usepackage{csquotes}
+\usepackage{mathptmx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage[printonlyused,noforwardlinks]{acronym}
+\usepackage{textcomp}
+\usepackage{amsmath}
+\usepackage[ngerman]{cleveref}
+\makeatletter
+% Akronym-Hyperlinks behalten, aber keine internen acronym-Labels durch cleveref erweitern.
+\AtBeginDocument{%
+    \let\AC@original@verridelabel\AC@verridelabel
+    \renewcommand*\AC@verridelabel[1]{%
+        \begingroup
+            \let\ltx@label\cref@old@label
+            \AC@original@verridelabel{#1}%
+        \endgroup
+    }%
+}
+\makeatother
+\usepackage{array}
+\usepackage{caption}
+\usepackage[backend=bibtex,citestyle=ieee]{biblatex}
+\usepackage{color}
+\addbibresource{resources/quellenverzeichnis.bib}
+
+\pagestyle{fancy}
+\fancyhf{}
+\setlength\headheight{60.0pt}
+\renewcommand{\headrulewidth}{0pt}
+\chead{\includegraphics[width=\textwidth]{resources/pictures/header.png}}
+\cfoot{\thepage}
+
+\newcounter{romanbeginningend}
+
+\begin{document}
+    \pagenumbering{gobble}
+    \include{cover}
+
+    \setcounter{page}{1}
+    \pagenumbering{Roman}
+    \tableofcontents
+    \newpage
+
+    \setcounter{secnumdepth}{0}
+    \clearpage
+    \phantomsection
+    \addcontentsline{toc}{section}{\listfigurename}
+    \listoffigures
+    \phantomsection
+    \addcontentsline{toc}{section}{\listtablename}
+    \listoftables
+    \newpage
+
+    \section{Abkürzungsverzeichnis}
+    \begin{acronym}[LängsteAbkürzung]
+        \acro{ASA}{Airbus Aerostructures}
+        \acro{NAK}{Nordakademie}
+        \acro{TP}{Transfer Paper}
+        \acro{SE}{Societas Europaea}
+    \end{acronym}
+
+    \newpage
+    \setcounter{secnumdepth}{3}
+    \setcounter{romanbeginningend}{\value{page}}
+    \setcounter{page}{1}
+    \pagenumbering{arabic}
+
+    \acused{SE}% Die Rechtsform im Firmennamen als Kürzel setzen.
+    \input{content/01_einleitung}
+    \input{content/02_beschaffungsprozess_und_datengrundlage}
+    \input{content/03_aussagekraft_der_lieferantenzahlungen}
+    \input{content/04_fazit}
+
+    \newpage
+    \pagenumbering{Roman}
+    \setcounter{page}{\value{romanbeginningend}}
+    \printbibliography[heading=bibintoc,title={Quellenverzeichnis}]
+\end{document}
