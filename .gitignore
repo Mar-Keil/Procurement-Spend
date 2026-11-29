@@ -1,6 +1,9 @@
 out/
 src/TL/build/
 
+/run-latex-tl-mac.sh
+/run-latex-ba-mac.sh
+
 AGENTS.md
 
 .idea
