@@ -1,12 +1,107 @@
-\documentclass[12pt,a4paper]{scrreprt}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\documentclass[12pt]{article}
+\usepackage[table]{xcolor}
 \usepackage[ngerman]{babel}
+\usepackage{iftex}
+\ifPDFTeX
+    \usepackage[utf8]{inputenc}
+    \usepackage[T1]{fontenc}
+\fi
+\usepackage[a4paper,lmargin=2cm,rmargin=2cm,tmargin=2cm,bmargin=3cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.30}
+\usepackage{graphicx}
+\graphicspath{{resources/pictures/}}
+\usepackage{wrapfig}
+\usepackage{csquotes}
+\usepackage{mathptmx}
+\ifPDFTeX\else
+    \usepackage{fontspec}
+    \setmainfont{Times New Roman}
+\fi
+\usepackage{fancyhdr}
+\usepackage{pdfpages}
+\usepackage[hidelinks]{hyperref}
+\usepackage{acronym}
+\usepackage{textcomp}
+\usepackage{subcaption}
+\usepackage{amsmath}
+\usepackage[ngerman]{cleveref}
+\usepackage{array}
+\usepackage{microtype}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
 
-\title{Bachelorarbeit}
-\author{}
-\date{}
+\usepackage[backend=bibtex,citestyle=ieee]{biblatex}
+\addbibresource{quellenverzeichnis.bib}
+\setcounter{biburllcpenalty}{100}
+\setcounter{biburlucpenalty}{100}
+\setcounter{biburlnumpenalty}{100}
+\AtEveryBibitem{%
+    \iffieldundef{doi}{}{%
+        \clearfield{url}%
+        \clearfield{urlyear}%
+        \clearfield{urlmonth}%
+        \clearfield{urlday}%
+    }%
+}
+\DeclareFieldFormat{doi}{%
+    \newline\mkbibacro{DOI}\addcolon\space
+    \href{https://doi.org/#1}{\mbox{\nolinkurl{#1}}}%
+}
+
+\makeatletter
+\renewcommand{\@pnumwidth}{2em}
+\makeatother
+
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{42pt}
+\renewcommand{\headrulewidth}{0pt}
+\rhead{\includegraphics[height=0.8cm]{logo.png}}
+\cfoot{\thepage}
+
+\newcounter{nextromanpage}
 
 \begin{document}
-    \maketitle
+    \pagenumbering{gobble}
+    \hypersetup{pageanchor=false}
+    \input{cover}
+
+    \pagenumbering{Roman}
+    \hypersetup{pageanchor=true}
+    \tableofcontents
+    \clearpage
+
+    \setcounter{secnumdepth}{0}
+    \phantomsection
+    \addcontentsline{toc}{section}{\listfigurename}
+    \listoffigures
+    \clearpage
+
+    \section{Abkürzungsverzeichnis}
+    \label{sec: abkuerzungsverzeichnis}
+    \begingroup
+    \setlength{\labelsep}{1em}
+    \begin{acronym}[NAK]
+        \acro{NAK}{NORDAKADEMIE}
+    \end{acronym}
+    \endgroup
+    \clearpage
+
+    \setcounter{nextromanpage}{\value{page}}
+    \setcounter{secnumdepth}{3}
+    \pagenumbering{arabic}
+    \input{content/main}
+    \clearpage
+
+    \pagenumbering{Roman}
+    \setcounter{page}{\value{nextromanpage}}
+    \printbibliography[heading=bibintoc,title={Quellenverzeichnis}]
+
+    \IfFileExists{content/appendix.tex}{%
+        \clearpage
+        \appendix
+        \input{content/appendix}%
+    }{}
 \end{document}
