@@ -1,0 +1,29 @@
+% !TeX root = ../../tl/main.tex
+\noindent\begin{minipage}{\linewidth}
+    \captionof{table}{Daten aus dem Einkauf}
+    \label{tab: daten-aus-dem-einkauf}
+    \small
+    \setlength{\extrarowheight}{2pt}
+    \begin{tabular}{|>{\raggedright\arraybackslash}p{.26\linewidth}|
+        >{\raggedright\arraybackslash}p{\dimexpr.74\linewidth-4\tabcolsep-3\arrayrulewidth\relax}|}
+        \hline
+        \textbf{Spaltenname} & \textbf{Bedeutung und Verwendung im Prozess} \\ \hline
+        \leavevmode\ac{PO} & Die Bestellnummer zur Identifizierung der Bestellung. \\ \hline
+        Item & Positionsnummer innerhalb der Bestellung. Zusammen mit der Bestellnummer
+            identifiziert sie die einzelne Bestellposition. \\ \hline
+        Order Date & Bestelldatum zur Angabe, wann die Bestellung aufgegeben wurde. \\ \hline
+        Invoice Date & Rechnungsdatum zur Angabe, wann der Lieferant die Rechnung ausgestellt hat.
+            Die Rechnung kann erst nach dem Wareneingang ausgestellt werden. \\ \hline
+        Supplier & Lieferant der Bestellung. \\ \hline
+        Currency & Währung, in der der Rechnungsbetrag angegeben ist. \\ \hline
+        Amount in \ac{PO} Currency & Betrag der zugeordneten Rechnungsposition in der jeweiligen
+            Währung. \\ \hline
+        Exchange Rate & Wechselkurs zur Umrechnung des Fremdwährungsbetrags in Euro. Für die
+            Ermittlung des Auszahlungsbetrags gilt der Kurs am Tag der Kontobelastung.
+        \\ \hline
+        Payment Term & Mit dem Lieferanten vereinbarte Regel zur Ermittlung des Zahlungstermins.
+            Ausgangspunkt für die Berechnung ist das \enquote{Invoice Date}. \\ \hline
+        \leavevmode\acs{HMG} Code & Schlüssel der Materialgruppe, der die Bestellposition zugeordnet
+            ist. \\ \hline
+    \end{tabular}\par
+\end{minipage}\par

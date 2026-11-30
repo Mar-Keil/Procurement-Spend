@@ -2,19 +2,109 @@
 \section{Beschaffungsprozess und Datengrundlage}
 \label{sec: beschaffungsprozess-und-datengrundlage}
 
+Die Liquiditätsplanung geht vom vorhandenen Zahlungsmittelbestand aus und ordnet die erwarteten Ein- und
+Auszahlungen ihren voraussichtlichen Zahlungsterminen zu. So lässt sich frühzeitig abschätzen, ob die
+verfügbaren Mittel ausreichen, um fällige Zahlungen zu leisten
+\cite[S.~1, 21]{schmidt_2023_liquiditaetsplanung}.
+
+Um diesen zeitlichen Zusammenhang einzuordnen, wird zunächst betrachtet, wie sich die Auslieferungen
+und Vorräte im Airbus-Konzern über das Jahr entwickeln. Anschließend wird erläutert, welche Belege von der
+Bestellung bis zur Zahlung entstehen und welche Angaben daraus für die Planung der Lieferantenzahlungen
+herangezogen werden können.
+
 \subsection{Unterjährige Entwicklung von Auslieferungen und Vorräten}
 \label{subsec: unterjaehrige-entwicklung-von-auslieferungen-und-vorraeten}
 
-\noindent\begin{minipage}{\linewidth}
-    \input{../resources/plots/vorraete}
-    \Vorratstabelle
-\end{minipage}
+Für die \ac{OP}, die zu Jahresbeginn erstellt wird, ist die Produktionsrate der Flugzeuge ein wesentlicher
+Bestandteil. Die geplante Rate gibt an, wie viele Flugzeuge eines Programms pro Monat gefertigt werden sollen
+\cite[S.~10, 30]{airbus_financial_statements_2025}.
 
-\medskip
+\par\bigskip
 \noindent\begin{minipage}{\linewidth}
-    \input{../resources/plots/auslieferungen}
     \Auslieferungstabelle
+    \vspace{16pt}
+    \input{../resources/plots/auslieferungen}
 \end{minipage}
 
-\subsection{Von der Bestellung bis zur Zahlung: Belege und Zeitpunkte}
+\par\bigskip
+\acused{DIO}\acused{DSO}\acused{DPO}
+Aus der geplanten Produktionsrate ergibt sich, welche Bauteile die Fertigung benötigt und wann sie verfügbar
+sein müssen. Mit dem Wareneingang gehen die beschafften Bauteile in den Vorratsbestand ein und binden dort
+Kapital. Der Cash Conversion Cycle gibt an, wie lange Kapital im operativen Geschäft durchschnittlich
+gebunden ist. Wie Abbildung~\ref{fig: cash-conversion-cycle} zeigt, ergibt sich die Kennzahl aus der
+durchschnittlichen Verweildauer der Vorräte~(\ac{DIO}) zuzüglich der Forderungslaufzeit bis zum
+Kundenzahlungseingang~(\ac{DSO}) und abzüglich der Laufzeit der Lieferantenverbindlichkeiten~(\ac{DPO}).
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+    \centering
+    \includegraphics[width=0.78\linewidth]{../resources/pictures/cash_conversion_cycle.png}
+    \captionsetup{font=small,skip=6pt}
+    \captionof{figure}[Cash Conversion Cycle]{Cash Conversion Cycle
+        (Quelle: KPMG (2008), o.~S. und Pfaff, D. et al. (2004), S.~75).}
+    \label{fig: cash-conversion-cycle}
+\end{minipage}
+\par\bigskip
+
+Treffen die für eine geplante Produktionsrate bestellten Bauteile wie vorgesehen ein, während sich ihre
+Verarbeitung verzögert oder sich die Auslieferung eines Flugzeugs verschiebt, verbleiben die gelieferten
+Bauteile in der Regel länger im Vorratsbestand als geplant \cite[S.~12]{airbus_financial_statements_2025}.
+In beiden Fällen verlängert sich die Verweildauer der betroffenen Vorräte~(\ac{DIO}) und damit bei
+unveränderten Forderungs- und Verbindlichkeitenlaufzeiten auch der Cash Conversion Cycle.
+
+Tabelle~\ref{tab: verkehrsflugzeugauslieferungen} zeigt, dass der Airbus-Konzern mit 766 Auslieferungen
+im Jahr 2024 und 793 im Jahr 2025 unter seinen ursprünglichen Jahreszielen von rund 800 beziehungsweise
+820 Flugzeugen blieb. Wie Abbildung~\ref{fig: verkehrsflugzeugauslieferungen} zeigt, war dabei die Zahl der
+Auslieferungen in beiden Jahren im vierten Quartal am höchsten.
+
+In Abbildung~\ref{fig: konzernvorraete} ist für die Jahre 2023 bis 2025 ein wiederkehrendes Muster
+erkennbar. Der Wert der Konzernvorräte stieg jeweils bis zum Ende des dritten Quartals und ging
+im vierten Quartal deutlich zurück. Dieser Verlauf kann darauf hindeuten, dass Materialien gleichmäßiger
+über das Jahr hinweg bestellt, als Flugzeuge ausgeliefert wurden.
+
+Zugleich stieg der Wert der Konzernvorräte von 33,741 Milliarden Euro Ende 2023 auf 41,676 Milliarden Euro
+Ende 2025. Den Anstieg von 2024 auf 2025 führt Airbus vor allem auf höhere Bestände an Rohmaterialien und
+unfertigen Erzeugnissen für den Produktionshochlauf zurück \cite[S.~34]{airbus_financial_statements_2025}.
+Zusätzlich stellt sich diesbezüglich jedoch die Frage, ob neben dem von Airbus beschriebenen
+Produktionshochlauf auch die in Abbildung \ref{fig: verkehrsflugzeugauslieferungen} zu erkennenden Abweichungen
+von den geplanten Fertigungsraten den Bestand an unfertigen Erzeugnissen zum Jahresende ungeplant erhöht haben.
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+    \Vorratstabelle
+    \vspace{16pt}
+    \input{../resources/plots/vorraete}
+\end{minipage}
+
+\subsection{Daten- und Prozesslandschaft des Einkaufs}
 \label{subsec: beschaffungsprozess-und-datenstruktur}
+
+Die Daten- und Prozesslandschaft des Einkaufs wird anhand eines vereinfachten Konzepts beschrieben.
+Tabelle~\ref{tab: daten-aus-dem-einkauf} zeigt die konzeptionell bereitgestellten Daten.
+Für die betrachteten \acsp{PO} gelten die Angaben als vollständig und fehlerfrei.
+
+Diese Transferleistung betrachtet nur \acsp{PO}, bei denen die Ware bereits eingegangen ist und ein
+\enquote{Invoice Date} vorliegt. Für eine Prognose von \acsp{PO} ohne Rechnung müsste zusätzlich
+berücksichtigt werden, wie sich Stornierungen, Teillieferungen oder Verrechnungen mit offenen Forderungen
+der \ac{ASA} gegenüber Lieferanten auf die erwarteten Zahlungen auswirken. Eine solche Prognose liegt
+außerhalb des Rahmens dieser Transferleistung.
+
+Der Zahlungstermin ist nicht direkt in den Daten angegeben, sondern ergibt sich aus dem mit dem Lieferanten
+vereinbarten \enquote{Payment Term}. Ausgangspunkt für die Berechnung ist das \enquote{Invoice Date}.
+Im Konzept gelten folgende \enquote{Payment Terms}:
+
+\begin{itemize}
+    \setlength{\itemsep}{2pt}
+    \item \textbf{10} – Zahlung am nächsten 10. eines Monats.
+    \item \textbf{20} – Zahlung am nächsten 20. eines Monats (nur interne \enquote{Supplier}).
+    \item \textbf{3010} – Zahlung nach Ablauf von 30 Tagen am darauffolgenden 10. eines Monats.
+    \item \textbf{6010} – Zahlung nach Ablauf von 60 Tagen am darauffolgenden 10. eines Monats.
+    \item \textbf{9010} – Zahlung nach Ablauf von 90 Tagen am darauffolgenden 10. eines Monats.
+\end{itemize}
+
+Sollte der Rechnungswert in einer Fremdwährung vorliegen, wird der Auszahlungsbetrag in Euro durch den
+Wechselkurs am Zahlungstag berechnet.
+
+\par\bigskip
+
+\input{../resources/tables/einkaufsdaten}

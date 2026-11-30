@@ -34,6 +34,7 @@
 \usepackage[backend=bibtex,citestyle=ieee]{biblatex}
 \usepackage{color}
 \addbibresource{quellenverzeichnis.bib}
+\setcounter{biburllcpenalty}{7000}
 
 \input{../resources/tables/vorraete}
 \input{../resources/tables/auslieferungen}
@@ -50,6 +51,10 @@
 \begin{document}
     \pagenumbering{gobble}
     \include{cover}
+
+    % Textbereich anheben und die Position der Seitenzahlen beibehalten.
+    \addtolength{\headsep}{-5mm}
+    \addtolength{\footskip}{-1mm}
 
     \setcounter{page}{1}
     \pagenumbering{Roman}
@@ -69,7 +74,13 @@
     \section{Abkürzungsverzeichnis}
     \begin{acronym}[LängsteAbkürzung]
         \acro{ASA}{Airbus Aerostructures}
+        \acro{DIO}{Days Inventory Outstanding}
+        \acro{DSO}{Days Sales Outstanding}
+        \acro{DPO}{Days Payables Outstanding}
+        \acro{HMG}{Harmonized Material Group}
         \acro{NAK}{Nordakademie}
+        \acro{OP}{Operative Planung}
+        \acro{PO}{Purchase Order}
         \acro{TP}{Transfer Paper}
         \acro{SE}{Societas Europaea}
     \end{acronym}
