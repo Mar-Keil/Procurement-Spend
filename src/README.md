@@ -1,7 +1,7 @@
 # Procurement-Spend
 
-- [Transferleistung](tl/README.md) – Bedeutung der Procurement-Spend-Analyse für Einkauf, Produktion und Liquiditätsplanung bei Airbus Aerostructures
-- [Bachelorarbeit](ba/README.md) – Datenaufbereitung, Prognose monatlicher Lieferantenzahlungen und Planungsnutzen bei Airbus Aerostructures
+- [Transferleistung](tl/README.md) – Folgen ungeplant längerer Kapitalbindung für die Liquidität bei Airbus Aerostructures
+- [Bachelorarbeit](ba/README.md) – Aufbereitung von Beschaffungsdaten sowie Entwicklung und Bewertung einer Prognose monatlicher Lieferantenzahlungen
 
 Mit den lokalen macOS-Skripten lässt sich jede Arbeit aus dem Projektstamm bauen und öffnen:
 
