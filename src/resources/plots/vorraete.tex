@@ -1,4 +1,5 @@
 \centering
+\resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[x=.062\linewidth,y=.21cm,font=\footnotesize]
     \node[anchor=south] at (7.5,18) {Milliarden Euro};
     \foreach \wert in {32,36,40,44,48} {
@@ -21,7 +22,8 @@
         \node[below=4mm] at ({(#1-2023)*4+(1+\ifblank{#4}{2}{4})/2},0) {#1};
     }
     \Vorratsdaten{\ZeichneVorratsjahr}
-\end{tikzpicture}
-\captionof{figure}[Vorräte des Airbus-Konzerns]{Vorräte des Airbus-Konzerns am Quartalsende.
+\end{tikzpicture}%
+}
+\captionof{figure}[Konzernvorräte von Airbus]{Konzernvorräte von Airbus am Quartalsende.
     Daten aus Tabelle~\ref{tab: konzernvorraete}.}
 \label{fig: konzernvorraete}

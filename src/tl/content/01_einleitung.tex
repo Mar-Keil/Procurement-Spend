@@ -2,33 +2,38 @@
 \section{Einleitung}
 \label{sec: einleitung}
 
-Wenn eine Rumpfsektion bei \ac{ASA} montiert wird, müssen dafür alle benötigten Materialien am Standort
-verfügbar sein \cite{airbus_aerostructures}. Der Einkauf bestellt Bauteile daher mit Blick auf einen geplanten
-Fertigungstermin dieser Rumpfsektion. Verschiebt sich der Fertigungstermin nach hinten, bleiben die Bauteile
-länger als geplant im Lager und binden damit Kapital. Die Rechnung des Lieferanten kann dennoch in dieser Zeit
-bereits fällig werden, weshalb unter anderem die Liquiditätsplanung diesen zeitlichen Versatz berücksichtigen
-muss, damit genügend Zahlungsmittel verfügbar sind.
+Wenn ein Flugzeug bei der \ac{Airbus} montiert wird, müssen dafür alle
+benötigten Materialien am Standort verfügbar sein. Der Einkauf bestellt Bauteile daher mit Blick auf den
+geplanten Fertigungstermin des Flugzeugs. Verschiebt sich der Fertigungstermin, können bereits gelieferte
+Bauteile länger als geplant im Lager bleiben und Kapital binden. Verschiebt sich die Auslieferung des
+Flugzeugs, kann sich auch die erwartete Kundenzahlung verzögern
+\cite[S.~58]{airbus_financial_statements_2025}.
+Die Lieferantenrechnung kann trotzdem zum vereinbarten Termin fällig werden. Die Liquiditätsplanung muss
+diesen zeitlichen Versatz berücksichtigen, damit genügend
+Zahlungsmittel verfügbar sind \cite[S.~1]{schmidt_2023_liquiditaetsplanung}.
 
-Im Geschäftsjahr 2025 stieg der Vorratswert des Airbus-Konzerns um rund 3,9 Milliarden Euro. Airbus führt den
-Anstieg vor allem auf Rohmaterialien und unfertige Erzeugnisse für den geplanten Produktionshochlauf zurück
-\cite[S.~34]{airbus_financial_statements_2025}. Auch bei der \ac{ASA} wirkte sich der Hochlauf auf die Vorräte
-aus. Laut Lagebericht war er der Hauptgrund dafür, dass der Bestand an unfertigen Erzeugnissen und Leistungen
-um 441 Millionen Euro stieg \cite[S.~17]{asa_lagebericht_2025}.
+Laut Konzernabschluss stieg der Vorratswert von \ac{Airbus} im Geschäftsjahr 2025 um rund 3,9 Milliarden Euro.
+\ac{Airbus} führt den Anstieg vor allem auf Rohmaterialien und unfertige Erzeugnisse für den geplanten
+Produktionshochlauf zurück \cite[S.~34]{airbus_financial_statements_2025}. Aus diesem Anstieg ergibt sich die
+Leitfrage dieser Transferleistung:
+\enquote{Wie kann sich eine ungeplant längere Kapitalbindung in Vorräten auf die Liquidität der \acl{Airbus}
+auswirken und wie kann eine Prognose der Lieferantenzahlungen helfen, den Mittelbedarf frühzeitig
+abzuschätzen?}
 
 In Abschnitt~\ref{subsec: unterjaehrige-entwicklung-von-auslieferungen-und-vorraeten} wird die Entwicklung der
-Kapitalbindung in Vorräten im Airbus-Konzern anhand der von Airbus veröffentlichten Berichte von 2023 bis
-Ende Juni 2026 untersucht, um ein mögliches Muster zu erkennen, welches in der Liquiditätsplanung berücksichtigt
-werden kann.
+Kapitalbindung in Vorräten von \ac{Airbus} anhand der Konzernberichte für den Zeitraum von 2023 bis Ende Juni
+2026 untersucht, um ein mögliches Muster zu erkennen, welches in der Liquiditätsplanung berücksichtigt werden
+kann.
 
 Abschnitt~\ref{subsec: beschaffungsprozess-und-datenstruktur} zeigt anhand eines vereinfachten
 Beispieldatensatzes, welche Angaben benötigt werden, um Lieferantenzahlungen zu erfassen und nach bestimmten
 Kriterien zu analysieren. Liegen solche Angaben für mehrere Zeiträume vor, lassen sie sich zu einer
 Zahlungsreihe zusammenführen, die als Grundlage für eine Prognose dienen kann.
 
-In Kapitel~\ref{sec: folgen-unterjaehriger-schwankungen} werden anschließend die Folgen und Risiken der
-unterjährigen Schwankungen für \ac{ASA} beleuchtet. Dabei wird untersucht, inwieweit die Liquiditätsplanung
-Kapitalreserven für diese Schwankungen berücksichtigen muss und welche Bedeutung ein Anstieg der Vorräte für
-das Eigenkapital und die Liquiditätsgrade hat.
+In Kapitel~\ref{sec: folgen-unterjaehriger-schwankungen} werden anschließend die Folgen der unterjährigen
+Schwankungen für die Liquidität von \ac{Airbus} untersucht. Dazu wird anhand einer beispielhaften
+Verschiebung einer Flugzeugauslieferung gezeigt, wie sich eine längere Kapitalbindung in den Vorräten auf die
+drei Liquiditätsgrade und den Cash Conversion Cycle auswirken kann.
 
 Kapitel~\ref{sec: prognose-der-lieferantenzahlungen} skizziert, wie sich aus den historischen Daten eine
 Prognose der Lieferantenzahlungen ableiten ließe. Dazu wird erläutert, welche Muster sich in den vergangenen

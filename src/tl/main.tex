@@ -43,7 +43,7 @@
 \fancyhf{}
 \setlength\headheight{60.0pt}
 \renewcommand{\headrulewidth}{0pt}
-\chead{\includegraphics[width=\textwidth]{../resources/pictures/header.png}}
+\chead{\includegraphics[width=\textwidth]{../resources/pictures/tl_header.png}}
 \cfoot{\thepage}
 
 \newcounter{romanbeginningend}
@@ -52,9 +52,10 @@
     \pagenumbering{gobble}
     \include{cover}
 
-    % Textbereich anheben und die Position der Seitenzahlen beibehalten.
-    \addtolength{\headsep}{-5mm}
-    \addtolength{\footskip}{-1mm}
+    % Textbereich und Position der Seitenzahlen für den Dokumentteil nach dem Deckblatt.
+    \addtolength{\headsep}{-7mm}
+    \addtolength{\textheight}{7mm}
+    \addtolength{\footskip}{-8mm}
 
     \setcounter{page}{1}
     \pagenumbering{Roman}
@@ -73,7 +74,7 @@
 
     \section{Abkürzungsverzeichnis}
     \begin{acronym}[LängsteAbkürzung]
-        \acro{ASA}{Airbus Aerostructures}
+        \acro{Airbus}{Airbus~SE}
         \acro{DIO}{Days Inventory Outstanding}
         \acro{DSO}{Days Sales Outstanding}
         \acro{DPO}{Days Payables Outstanding}
@@ -82,7 +83,6 @@
         \acro{OP}{Operative Planung}
         \acro{PO}{Purchase Order}
         \acro{TP}{Transfer Paper}
-        \acro{SE}{Societas Europaea}
     \end{acronym}
 
     \newpage
@@ -91,7 +91,6 @@
     \setcounter{page}{1}
     \pagenumbering{arabic}
 
-    \acused{SE}% Die Rechtsform im Firmennamen als Kürzel setzen.
     \input{content/01_einleitung}
     \input{content/02_beschaffungsprozess_und_datengrundlage}
     \input{content/03_folgen_unterjaehriger_schwankungen}

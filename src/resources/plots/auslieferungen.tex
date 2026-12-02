@@ -1,9 +1,10 @@
 \centering
+\resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[x=.062\linewidth,y=.005cm,font=\footnotesize,
     quartalsbalken/.style={fill=blue!25!gray},
     kumuliert/.style={teal!75!black,thick},
     jahresziel/.style={black,densely dashed,thick}]
-    \node[anchor=south,font=\normalsize] at (7.5,940) {Verkehrsflugzeuge in Stück};
+    \node[anchor=south,font=\small] at (7.5,940) {Verkehrsflugzeuge in Stück};
     \foreach \wert in {0,200,400,600,800} {
         \draw[gray!30] (.5,\wert) -- (14.5,\wert);
         \node[left] at (.5,\wert) {\wert};
@@ -33,6 +34,7 @@
     \node[right] at (5.2,-269) {Seit Januar};
     \draw[jahresziel] (8.5,-269) -- (9.2,-269);
     \node[right] at (9.2,-269) {Ursprüngliches Jahresziel};
-\end{tikzpicture}
+\end{tikzpicture}%
+}
 \captionof{figure}{Auslieferung von Verkehrsflugzeugen}
 \label{fig: verkehrsflugzeugauslieferungen}
