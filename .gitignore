@@ -1,8 +1,9 @@
 out/
 src/tl/build/
 
-/run-latex-tl-mac.sh
-/run-latex-ba-mac.sh
+/run-latex-tl.sh
+/run-latex-ba.sh
+/run-latex-auftragsklaerung.sh
 
 AGENTS.md
 

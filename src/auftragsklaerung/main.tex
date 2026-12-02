@@ -1,0 +1,51 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{lmodern}
+\usepackage[margin=20mm,top=12mm,bottom=15mm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{etoolbox}
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\definecolor{formularblau}{HTML}{06245E}
+\input{antworten}
+
+% Leere Felder bieten Platz für handschriftliche Antworten. Ausgefüllte Felder wachsen mit dem Text.
+\newcommand{\frage}[2]{%
+    \par\addvspace{3mm}
+    \begin{minipage}{\linewidth}
+        \setlength{\fboxsep}{1.7mm}%
+        \colorbox{formularblau}{\parbox{\dimexpr\linewidth-2\fboxsep}{%
+            \raggedright\bfseries\color{white}#1}}\par\nointerlineskip
+        \fcolorbox{formularblau}{white}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{%
+            \raggedright\ifdefempty{#2}{\rule{0pt}{22mm}}{#2}}}
+    \end{minipage}\par
+}
+
+\begin{document}
+\includegraphics[width=\linewidth]{../resources/pictures/tl_header.png}
+
+\vspace{4mm}
+{\large\bfseries\color{formularblau}Auftragsklärung Transferleistungen Theorie/Praxis\par}
+\vspace{3mm}
+Matrikelnummer: \Matrikelnummer
+
+\frage{Wie lautet Ihr Thema (die betriebliche Fragestellung/das betriebliche Problem)?}{\Thema}
+
+\frage{Was ist der Anlass für die Fragestellung bzw. das Problem?\\
+    \textit{Wie wurde ich oder mein betrieblicher Betreuer auf das Problem aufmerksam und was
+    wurde ggf. schon unternommen?}}{\Anlass}
+
+\frage{Wie stellt sich die Fragestellung bzw. das Problem konkret in der Arbeitssituation dar?\\
+    \textit{Was bedeutet es, die Fragestellung bzw. das Problem noch nicht beantwortet bzw. gelöst
+    zu haben?}}{\Arbeitssituation}
+
+\frage{Was ist das Ziel der Transferleistung?}{\Ziel}
+
+\frage{Wie ist das Vorgehen bei der Beantwortung der Fragestellung/des Problems geplant?\\
+    \textit{Mit welchen Methoden/Materialien will ich dies herausfinden/belegen/prüfen?\\
+    Was will ich in meiner Transferleistung hauptsächlich tun: argumentieren? analysieren?
+    vergleichen? interpretieren? prüfen?}}{\Vorgehen}
+\end{document}
