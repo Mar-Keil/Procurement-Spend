@@ -10,7 +10,7 @@
 \usepackage{setspace}
 \setstretch{1.30}
 \usepackage{graphicx}
-\graphicspath{{resources/pictures/}}
+\graphicspath{{../resources/pictures/}{resources/pictures/}}
 \usepackage{wrapfig}
 \usepackage{csquotes}
 \usepackage{mathptmx}
@@ -27,6 +27,8 @@
 \usepackage{amsmath}
 \usepackage[ngerman]{cleveref}
 \usepackage{array}
+\usepackage{booktabs}
+\usepackage{tikz}
 \usepackage{microtype}
 \clubpenalty=10000
 \widowpenalty=10000
@@ -50,6 +52,8 @@
     \href{https://doi.org/#1}{\mbox{\nolinkurl{#1}}}%
 }
 
+\input{../resources/tables/auslieferungen}
+
 \makeatletter
 \renewcommand{\@pnumwidth}{2em}
 \makeatother
@@ -58,7 +62,7 @@
 \fancyhf{}
 \setlength{\headheight}{42pt}
 \renewcommand{\headrulewidth}{0pt}
-\rhead{\includegraphics[height=0.8cm]{logo.png}}
+\rhead{\includegraphics[height=0.8cm]{nak_logo.png}}
 \cfoot{\thepage}
 
 \newcounter{nextromanpage}
