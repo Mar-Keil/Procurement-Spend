@@ -1,0 +1,12 @@
+\babel@toc {ngerman}{}\relax 
+\contentsline {section}{Abbildungsverzeichnis}{II}{section*.2}%
+\contentsline {section}{Tabellenverzeichnis}{II}{section*.4}%
+\contentsline {section}{Abkürzungsverzeichnis}{III}{section*.6}%
+\contentsline {section}{\numberline {1}Einleitung}{1}{section.1}%
+\contentsline {section}{\numberline {2}Beschaffungsprozess und Datengrundlage}{1}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Unterjährige Entwicklung von Auslieferungen und Vorräten}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Daten- und Prozesslandschaft des Einkaufs}{4}{subsection.2.2}%
+\contentsline {section}{\numberline {3}Folgen unterjähriger Schwankungen für Kapitalbindung und Liquidität}{5}{section.3}%
+\contentsline {section}{\numberline {4}Prognose der Lieferantenzahlungen für die Liquiditätsplanung}{5}{section.4}%
+\contentsline {section}{\numberline {5}Fazit}{5}{section.5}%
+\contentsline {section}{Quellenverzeichnis}{IV}{section*.14}%

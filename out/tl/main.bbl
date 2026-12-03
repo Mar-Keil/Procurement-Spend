@@ -1,0 +1,415 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated as
+% required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+\datalist[entry]{none/global//global/global/global}
+  \entry{airbus_financial_statements_2025}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 28.11.2026}
+    \field{title}{Financial Statements 2025}
+    \verb{url}
+    \verb https://www.airbus.com/sites/default/files/2026-02/airbus_fy_2025_fin
+    \verb ancial_statements.pdf
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{schmidt_2023_liquiditaetsplanung}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=ST}{%
+         family={Schmidt},
+         familyi={S\bibinitperiod},
+         given={Thomas},
+         giveni={T\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Springer Gabler}%
+    }
+    \strng{namehash}{ST1}
+    \strng{fullhash}{ST1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1007/978-3-658-42388-9
+    \endverb
+    \field{subtitle}{Das Steuerungstool für zukunftssicheres unternehmerisches
+  Handeln -- ein Praxisleitfaden}
+    \field{title}{Liquiditätsplanung}
+    \list{location}{1}{%
+      {Wiesbaden}%
+    }
+    \field{year}{2023}
+  \endentry
+
+  \entry{airbus_ziel_2023}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 30.11.2026}
+    \field{title}{Airbus reports Full-Year (FY) 2022 results}
+    \verb{url}
+    \verb https://www.airbus.com/sites/g/files/jlcbta136/files/2023-02/EN-Press
+    \verb -Release-Airbus-FY2022-Results.pdf
+    \endverb
+    \field{year}{2023}
+  \endentry
+
+  \entry{airbus_ziel_2024}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 30.11.2026}
+    \field{title}{Airbus reports Full-Year (FY) 2023 results}
+    \verb{url}
+    \verb https://www.airbus.com/sites/default/files/2024-02/EN-Press-Release-A
+    \verb irbus-FY2023-Results.pdf
+    \endverb
+    \field{year}{2024}
+  \endentry
+
+  \entry{airbus_ziel_2025}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 30.11.2026}
+    \field{title}{Airbus reports Full-Year (FY) 2024 results}
+    \verb{url}
+    \verb https://www.airbus.com/sites/g/files/jlcbta136/files/2025-02/EN-Press
+    \verb -Release-Airbus-FY2024-Results-54jr7f.pdf
+    \endverb
+    \field{year}{2025}
+  \endentry
+
+  \entry{airbus_ziel_2026}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 30.11.2026}
+    \field{title}{Airbus reports Full-Year (FY) 2025 results}
+    \verb{url}
+    \verb https://www.airbus.com/sites/default/files/2026-02/press-release-airb
+    \verb us-fy2025-results_hm0612.pdf
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{airbus_q1_2024}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Unaudited Condensed Interim {IFRS} Consolidated Financial
+  Information for the three-month period ended 31 March 2024}
+    \verb{url}
+    \verb https://www.eqs-news.com/media/document/1fc07458-04fb-46dd-ae0e-beb21
+    \verb ed7544c/assets/NL0000235190-Q1-2024-EQ-E-00.pdf
+    \endverb
+    \field{year}{2024}
+  \endentry
+
+  \entry{airbus_h1_2024}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{First half-year 2024 Financial Report}
+    \verb{url}
+    \verb https://www.airbus.com/sites/g/files/jlcbta136/files/2024-07/H1%2724_
+    \verb Airbus%20Financial%20Statements.pdf
+    \endverb
+    \field{year}{2024}
+  \endentry
+
+  \entry{airbus_9m_2024}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Unaudited Condensed Interim {IFRS} Consolidated Financial
+  Information for the nine-month period ended 30 September 2024}
+    \verb{url}
+    \verb https://www.eqs-news.com/media/document/006e4318-99f1-421b-b743-9639f
+    \verb 74ca543/assets/NL0000235190-Q3-2024-EQ-E-00.pdf
+    \endverb
+    \field{year}{2024}
+  \endentry
+
+  \entry{airbus_financial_statements_2023}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Financial Statements 2023}
+    \verb{url}
+    \verb https://www.airbus.com/sites/default/files/2024-06/Airbus_2023_Financ
+    \verb ialStatements.pdf
+    \endverb
+    \field{year}{2024}
+  \endentry
+
+  \entry{airbus_q1_2025}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Unaudited Condensed Interim {IFRS} Consolidated Financial
+  Information for the three-month period ended 31 March 2025}
+    \verb{url}
+    \verb https://www.eqs-news.com/media/document/d6784290-d5c1-403e-8b6d-4bde6
+    \verb 85a41ed/assets/NL0000235190-Q1-2025-EQ-E-00.pdf
+    \endverb
+    \field{year}{2025}
+  \endentry
+
+  \entry{airbus_h1_2025}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{First half-year 2025 Financial Report}
+    \verb{url}
+    \verb https://www.airbus.com/sites/default/files/2025-07/airbus_financial_s
+    \verb tatements_h125.pdf
+    \endverb
+    \field{year}{2025}
+  \endentry
+
+  \entry{airbus_9m_2025}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Unaudited Condensed Interim {IFRS} Consolidated Financial
+  Information for the nine-month period ended 30 September 2025}
+    \verb{url}
+    \verb https://www.eqs-news.com/media/document/31848fcc-b924-454a-a5d9-8fda5
+    \verb 5818a2a/assets/NL0000235190-Q3-2025-EQ-E-00.pdf
+    \endverb
+    \field{year}{2025}
+  \endentry
+
+  \entry{airbus_q1_2026}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Unaudited Condensed Interim {IFRS} Consolidated Financial
+  Statements for the three-month period ended 31 March 2026}
+    \verb{url}
+    \verb https://www.eqs-news.com/media/document/ab51c7dc-a4bc-4dba-8b6e-5605b
+    \verb 0c02c0a/assets/NL0000235190-Q1-2026-EQ-E-00.pdf
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{airbus_h1_2026}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{First half-year 2026 Financial Report}
+    \verb{url}
+    \verb https://www.eqs-news.com/media/document/8917e623-3b9b-4f5c-a05c-a105f
+    \verb 38be8f0/assets/NL0000235190-Q2-2026-EQ-E-00.pdf
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{airbus_q1_2023}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Unaudited Condensed Interim {IFRS} Consolidated Financial
+  Information for the three-month period ended 31 March 2023}
+    \verb{url}
+    \verb https://www.eqs-news.com/media/document/5efeedf0-bb34-462e-aa9c-bda53
+    \verb 431164a/assets/NL0000235190-Q1-2023-EQ-E-00.pdf
+    \endverb
+    \field{year}{2023}
+  \endentry
+
+  \entry{airbus_h1_2023}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{First half-year 2023 Financial Report}
+    \verb{url}
+    \verb https://www.airbus.com/sites/g/files/jlcbta136/files/2023-07/Airbus_S
+    \verb N_H1_2023_0.pdf
+    \endverb
+    \field{year}{2023}
+  \endentry
+
+  \entry{airbus_9m_2023}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Unaudited Condensed Interim {IFRS} Consolidated Financial
+  Information for the nine-month period ended 30 September 2023}
+    \verb{url}
+    \verb https://www.eqs-news.com/media/document/1c93428a-9968-461d-b303-e07a0
+    \verb 69fac1d/assets/NL0000235190-Q3-2023-EQ-E-00.pdf
+    \endverb
+    \field{year}{2023}
+  \endentry
+
+  \entry{airbus_financial_statements_2024}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Airbus SE}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{addendum}{Abgerufen am 29.11.2026}
+    \field{title}{Financial Statements 2024}
+    \verb{url}
+    \verb https://www.airbus.com/sites/default/files/2025-04/Airbus%20Financial
+    \verb %20Statements%202024%20%281%29.pdf
+    \endverb
+    \field{year}{2025}
+  \endentry
+\enddatalist
+\endinput
