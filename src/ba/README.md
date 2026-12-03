@@ -4,9 +4,8 @@
 
 **Leitfrage**
 
-Wie lassen sich Bestell- und Rechnungsdaten des Einkaufsbereichs von Airbus Aerostructures als Grundlage für
-ein mathematisches Modell zur Prognose der monatlichen Lieferantenzahlungen aufbereiten und inwieweit kann die
-daraus abgeleitete Prognose die Liquiditätsplanung unterstützen?
+Wie lassen sich die monatlichen Lieferantenzahlungen von Airbus Aerostructures auf Basis aufbereiteter
+Beschaffungsdaten prognostizieren, und inwieweit eignet sich die Prognose für die Liquiditätsplanung?
 
 Die [Transferleistung](../tl/README.md) untersucht die Folgen ungeplant längerer Kapitalbindung für die
 Liquidität und leitet daraus die Idee für eine Prognose der Lieferantenzahlungen ab. Die Bachelorarbeit
