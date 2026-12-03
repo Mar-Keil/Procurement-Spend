@@ -1,5 +1,13 @@
-
 src/tl/build/
+
+/out/*
+!/out/auftragsklaerung/
+!/out/ba/
+!/out/tl/
+/out/*/*
+!/out/auftragsklaerung/main.pdf
+!/out/ba/main.pdf
+!/out/tl/main.pdf
 
 /run-latex-tl.sh
 /run-latex-ba.sh
