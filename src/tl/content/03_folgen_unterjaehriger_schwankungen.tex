@@ -1,9 +1,26 @@
 % !TeX root = ../main.tex
-\section{Folgen unterjähriger Schwankungen für Kapitalbindung und Liquidität}
+\section{Kapitalbindung und Liquidität bei verspäteter Auslieferung}
 \label{sec: folgen-unterjaehriger-schwankungen}
 
-% Arbeitsnotiz
-% - An Kapitel 2 anknüpfen und Produktionsrate, Materialbedarf und Beschaffungstermine miteinander verbinden.
-% - Zeigen, wie spätere Fertigung oder Auslieferung die Kapitalbindung in Vorräten verlängern kann.
-%   Lieferantenzahlungen können wie geplant fällig werden, während sich erwartete Einzahlungen verschieben.
-% - Daraus ableiten, warum für die Planung Betrag und Zeitpunkt der Lieferantenzahlungen wichtig sind.
+Anhand eines fiktiven Beispiels werden die Auswirkungen einer verspäteten Auslieferung dargestellt. Das
+Beispiel knüpft an die in Abschnitt~\ref{subsec: unterjaehrige-entwicklung-von-auslieferungen-und-vorraeten}
+beschriebene Entwicklung der Auslieferungen an.
+
+Angenommen, \ac{Airbus} erhält eine Bestellung für einen A350-900 im Wert von 300~Millionen Euro. Als
+Auslieferungstermin ist der 15.~August vereinbart. Der Kunde zahlt den gesamten Betrag bei der Auslieferung.
+Zur Vereinfachung wird angenommen, dass alle Bauteile für den A350-900 am 2.~Januar planmäßig bei \ac{Airbus}
+eintreffen und am selben Tag in Rechnung gestellt werden. Für alle Lieferanten gilt die in
+Abschnitt~\ref{subsec: beschaffungsprozess-und-datenstruktur} beschriebene Zahlungsbedingung 6010. Die
+Bauteilkosten in Höhe von 150~Millionen Euro werden also vollständig am 10.~März bezahlt.
+
+Verzögerungen in der Herstellung verschieben nun die Auslieferung auf den 15.~Dezember.
+Dadurch steigt die Verweildauer der Vorräte (\ac{DIO}) von 225 auf 347 Tage. Der Wert der Bauteile bleibt auch
+nach ihrem Einbau bis zur Auslieferung im Vorratsvermögen gebunden. Die Laufzeit der
+Lieferantenverbindlichkeiten (\ac{DPO}) beträgt in beiden Fällen 67 Tage, da \ac{Airbus} die Lieferanten wie
+geplant am 10.~März bezahlt. Die Forderungslaufzeit (\ac{DSO}) beträgt jeweils null Tage, weil der Kunde am
+Tag der Auslieferung zahlt.
+
+Damit verlängert sich der Cash Conversion Cycle um dieselben 122 Tage wie die Verweildauer der Vorräte.
+Die Berechnung in Tabelle~\ref{tab: cash-conversion-cycle-a350} geht von einem Jahr mit 365 Tagen aus.
+
+\input{../resources/tables/cash_conversion_cycle}
