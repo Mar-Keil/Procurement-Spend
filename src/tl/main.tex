@@ -52,10 +52,9 @@
     \pagenumbering{gobble}
     \include{cover}
 
-    % Textbereich und Position der Seitenzahlen für den Dokumentteil nach dem Deckblatt.
-    \addtolength{\headsep}{-7mm}
-    \addtolength{\textheight}{7mm}
-    \addtolength{\footskip}{-8mm}
+    % Ab dem Inhaltsverzeichnis endet der Textbereich 20 mm und die Fußzeile 12,5 mm vor dem Blattrand.
+    \newgeometry{lmargin=2cm,rmargin=2cm,tmargin=31.87mm,headheight=60pt,headsep=5.08pt,
+        bmargin=20mm,footskip=7.5mm}
 
     \setcounter{page}{1}
     \pagenumbering{Roman}

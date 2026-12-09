@@ -2,25 +2,39 @@
 \section{Kapitalbindung und Liquidität bei verspäteter Auslieferung}
 \label{sec: folgen-unterjaehriger-schwankungen}
 
-Anhand eines fiktiven Beispiels werden die Auswirkungen einer verspäteten Auslieferung dargestellt. Das
-Beispiel knüpft an die in Abschnitt~\ref{subsec: unterjaehrige-entwicklung-von-auslieferungen-und-vorraeten}
-beschriebene Entwicklung der Auslieferungen an.
+Ob verspätete Auslieferungen zu einem ungeplanten Anstieg des Bestands an unfertigen Erzeugnissen zum
+Jahresende beigetragen haben, bleibt anhand der in
+Abschnitt~\ref{subsec: unterjaehrige-entwicklung-von-auslieferungen-und-vorraeten} dargestellten Konzernzahlen
+offen. Um dennoch die möglichen Folgen einer solchen Verzögerung zu untersuchen, vergleicht das folgende fiktive
+Beispiel eine planmäßige mit einer verspäteten Auslieferung desselben Flugzeugs.
 
-Angenommen, \ac{Airbus} erhält eine Bestellung für einen A350-900 im Wert von 300~Millionen Euro. Als
-Auslieferungstermin ist der 15.~August vereinbart. Der Kunde zahlt den gesamten Betrag bei der Auslieferung.
-Zur Vereinfachung wird angenommen, dass alle Bauteile für den A350-900 am 2.~Januar planmäßig bei \ac{Airbus}
-eintreffen und am selben Tag in Rechnung gestellt werden. Für alle Lieferanten gilt die in
-Abschnitt~\ref{subsec: beschaffungsprozess-und-datenstruktur} beschriebene Zahlungsbedingung 6010. Die
-Bauteilkosten in Höhe von 150~Millionen Euro werden also vollständig am 10.~März bezahlt.
+Der Vergleich zeigt zum einen, um wie viele Tage sich die Kapitalbindung in den Vorräten durch die verschobene
+Auslieferung verlängert. Zum anderen wird anhand der drei Liquiditätsgrade berechnet, wie sich die Verschiebung
+bis zum Tag der Auslieferung auf die Liquidität in dieser Zeit auswirken kann.
 
-Verzögerungen in der Herstellung verschieben nun die Auslieferung auf den 15.~Dezember.
-Dadurch steigt die Verweildauer der Vorräte (\ac{DIO}) von 225 auf 347 Tage. Der Wert der Bauteile bleibt auch
-nach ihrem Einbau bis zur Auslieferung im Vorratsvermögen gebunden. Die Laufzeit der
-Lieferantenverbindlichkeiten (\ac{DPO}) beträgt in beiden Fällen 67 Tage, da \ac{Airbus} die Lieferanten wie
-geplant am 10.~März bezahlt. Die Forderungslaufzeit (\ac{DSO}) beträgt jeweils null Tage, weil der Kunde am
-Tag der Auslieferung zahlt.
+Für das Beispiel wird angenommen, dass \ac{Airbus} einen Auftrag für einen A350-1000 in Höhe von
+300~Millionen Euro erhält \cite[S.~2]{airbus_listenpreise_2018}. Als Termin für die Auslieferung ist der
+15.~August vereinbart, wobei der Kunde planmäßig das vollständige Flugzeug am Tag der Auslieferung
+bezahlen soll.
 
-Damit verlängert sich der Cash Conversion Cycle um dieselben 122 Tage wie die Verweildauer der Vorräte.
-Die Berechnung in Tabelle~\ref{tab: cash-conversion-cycle-a350} geht von einem Jahr mit 365 Tagen aus.
+Zur Vereinfachung wird angenommen, dass alle Bauteile für den A350-1000 am 2.~Januar bei \ac{Airbus}
+eintreffen und am selben Tag in Rechnung gestellt werden. Die Bauteilkosten betragen insgesamt
+150~Millionen Euro. Im Beispiel gilt für alle Lieferanten die Zahlungsbedingung 6010 aus
+Abschnitt~\ref{subsec: beschaffungsprozess-und-datenstruktur}. Die Frist beträgt also 60 Tage ab Rechnungsdatum.
+Gezahlt wird am darauffolgenden 10.~eines Monats. Damit zahlt \ac{Airbus} den Gesamtbetrag am 10.~März.
 
+Verzögerungen in der Herstellung verschieben nun die Auslieferung vom 15.~August auf den 15.~Dezember.
+Dadurch steigt die Verweildauer der Vorräte (\ac{DIO}) von 225 auf 347 Tage für diesen A350-1000. Die Laufzeit
+der Lieferantenverbindlichkeiten (\ac{DPO}) beträgt in beiden Fällen 67 Tage, da \ac{Airbus} die Lieferanten
+wie geplant trotz der Verzögerung am 10.~März bezahlt. Die Forderungslaufzeit (\ac{DSO}) beträgt jeweils null
+Tage, weil der Kunde am Tag der Auslieferung zahlt.
+
+\par\addvspace{\intextsep}
 \input{../resources/tables/cash_conversion_cycle}
+\par\addvspace{\intextsep}
+
+% TODO: Kapitalbindung und Liquiditätsgrade bei planmäßiger und verspäteter Auslieferung vergleichen.
+% Beide Szenarien mit den Werten aus der Konzernbilanz von Airbus zum 31. Dezember 2025 beginnen.
+% Zum 2. Januar, 10. März, 15. August und 15. Dezember die betroffenen Bilanzposten anhand des Beispiels
+% fortschreiben. Die übrigen Posten bleiben im Modell konstant. Die drei Liquiditätsgrade für beide
+% Szenarien je Stichtag berechnen und den Unterschied am geplanten Auslieferungstermin erläutern.
