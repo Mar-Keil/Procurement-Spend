@@ -26,15 +26,35 @@ Gezahlt wird am darauffolgenden 10.~eines Monats. Damit zahlt \ac{Airbus} den Ge
 Verzögerungen in der Herstellung verschieben nun die Auslieferung vom 15.~August auf den 15.~Dezember.
 Dadurch steigt die Verweildauer der Vorräte (\ac{DIO}) von 225 auf 347 Tage für diesen A350-1000. Die Laufzeit
 der Lieferantenverbindlichkeiten (\ac{DPO}) beträgt in beiden Fällen 67 Tage, da \ac{Airbus} die Lieferanten
-wie geplant trotz der Verzögerung am 10.~März bezahlt. Die Forderungslaufzeit (\ac{DSO}) beträgt jeweils null
+wie geplant, trotz der Verzögerung, am 10.~März bezahlt. Die Forderungslaufzeit (\ac{DSO}) beträgt jeweils null
 Tage, weil der Kunde am Tag der Auslieferung zahlt.
 
 \par\addvspace{\intextsep}
 \input{../resources/tables/cash_conversion_cycle}
 \par\addvspace{\intextsep}
 
-% TODO: Kapitalbindung und Liquiditätsgrade bei planmäßiger und verspäteter Auslieferung vergleichen.
-% Beide Szenarien mit den Werten aus der Konzernbilanz von Airbus zum 31. Dezember 2025 beginnen.
-% Zum 2. Januar, 10. März, 15. August und 15. Dezember die betroffenen Bilanzposten anhand des Beispiels
-% fortschreiben. Die übrigen Posten bleiben im Modell konstant. Die drei Liquiditätsgrade für beide
-% Szenarien je Stichtag berechnen und den Unterschied am geplanten Auslieferungstermin erläutern.
+Die Berechnung des verlängerten Cash Conversion Cycle ist für die Beurteilung der Liquidität relevant,
+da sich die längere Kapitalbindung in den Vorräten während dieses Zeitraums auf die Liquiditätsgrade
+auswirken kann. Um diese Auswirkungen nachvollziehen zu können, wird der fiktive A350-1000 zusätzlich in die
+veröffentlichten Konzernbilanzwerte zum 30. September 2026 eingerechnet.
+Tabelle~\ref{tab: a350-bilanzszenarien} zeigt die daraus resultierenden Bilanzwerte für die planmäßige und
+die verspätete Auslieferung.
+
+\smallskip
+\noindent Der zusätzliche A350-1000 wirkt sich wie folgt auf die Bilanz aus:
+
+\begin{itemize}
+    \item \textbf{Planmäßige Auslieferung:} Mit dem Wareneingang im Januar erhöhen sich die Vorräte um
+    150~Millionen Euro. Die Zahlung an die Lieferanten im März verringert die Zahlungsmittel um denselben
+    Betrag. Bei der Auslieferung im August verringern sich die Vorräte wieder um 150~Millionen Euro und die
+    Kundenzahlung von 300~Millionen Euro erhöhen die Zahlungsmittel. Zum 30.~September entsprechen die Vorräte
+    damit dem veröffentlichten Bilanzwert, während die Zahlungsmittel um 150~Millionen Euro darüber liegen.
+    \item \textbf{Verspätete Auslieferung:} Der Wareneingang im Januar und die Lieferantenzahlung im März
+    wirken sich wie bei der planmäßigen Auslieferung auf die Bilanz aus. Da das Flugzeug erst im Dezember
+    ausgeliefert und bezahlt wird, bleiben die Bauteile zum 30.~September in den Vorräten und die
+    Kundenzahlung steht noch aus. Am Stichtag liegen die Vorräte daher um 150~Millionen Euro über dem
+    veröffentlichten Bilanzwert und die Zahlungsmittel um 150~Millionen Euro darunter.
+\end{itemize}
+
+\par\addvspace{\intextsep}
+\input{../resources/tables/a350_bilanzszenarien}

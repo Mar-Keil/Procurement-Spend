@@ -4,14 +4,14 @@
     quartalsbalken/.style={fill=blue!25!gray},
     kumuliert/.style={teal!75!black,thick},
     jahresziel/.style={black,densely dashed,thick}]
-    \node[anchor=south,font=\small] at (7.5,940) {Verkehrsflugzeuge in Stück};
+    \node[anchor=south,font=\small] at (8,940) {Verkehrsflugzeuge in Stück};
     \foreach \wert in {0,200,400,600,800} {
-        \draw[gray!30] (.5,\wert) -- (14.5,\wert);
+        \draw[gray!30] (.5,\wert) -- (15.5,\wert);
         \node[left] at (.5,\wert) {\wert};
     }
     \newcommand{\ZeichneLieferjahr}[6]{%
         \begin{scope}[shift={({(#1-2023)*4},0)}]
-            \def\letztesQuartal{\ifblank{#5}{2}{4}}
+            \def\letztesQuartal{\ifblank{#6}{\ifblank{#5}{2}{3}}{4}}
             \draw[jahresziel] (.55,#2) -- ({\letztesQuartal+.45},#2);
             \foreach \summe [count=\quartal,remember=\summe as \vorwert (initially 0)] in {#3,#4,#5,#6} {
                 \ifx\summe\empty\else
