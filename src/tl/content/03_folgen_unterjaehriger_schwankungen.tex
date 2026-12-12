@@ -1,4 +1,5 @@
 % !TeX root = ../main.tex
+\vspace{3pt}
 \section{Kapitalbindung und Liquidität bei verspäteter Auslieferung}
 \label{sec: folgen-unterjaehriger-schwankungen}
 
@@ -59,4 +60,64 @@ die verspätete Auslieferung.
 \input{../resources/tables/a350_bilanzszenarien}
 \par\addvspace{\intextsep}
 
+Um beurteilen zu können, inwieweit die verschobene Auslieferung die Zahlungsfähigkeit von \ac{Airbus}
+beeinflusst, werden die in Tabelle~\ref{tab: a350-bilanzszenarien} dargestellten Bilanzposten zur Berechnung
+der drei Liquiditätsgrade herangezogen. Diese geben an, zu welchem Anteil das kurzfristige Fremdkapital am
+Bilanzstichtag durch die jeweils betrachteten Vermögenswerte gedeckt ist
+\cite[S.~194]{grethler_schmitt_2019_liquiditaetsgrade}.
+
+\begin{itemize}
+    \setlength{\itemsep}{3pt}
+    \item \textbf{Liquidität ersten Grades:} berücksichtigt ausschließlich die unmittelbar
+    verfügbaren Zahlungsmittel. Sie gibt somit an, welchen Anteil seiner kurzfristigen Verbindlichkeiten
+    ein Unternehmen unmittelbar begleichen könnte. \cite[S.~194]{grethler_schmitt_2019_liquiditaetsgrade}
+    \item \textbf{Liquidität zweiten Grades:} berücksichtigt zusätzlich die kurzfristigen Forderungen.
+    Bei offenen Kundenrechnungen gibt das vereinbarte Zahlungsziel einen Anhaltspunkt dafür, wann der
+    Zahlungseingang zu erwarten ist. Für eigene Zahlungen stehen die Beträge erst zur Verfügung,
+    sobald die Kunden tatsächlich zahlen. \cite[S.~194]{grethler_schmitt_2019_liquiditaetsgrade}
+    \item \textbf{Liquidität dritten Grades:} bezieht darüber hinaus die Vorräte ein. Das darin
+    gebundene Kapital steht dem Unternehmen allerdings erst wieder in Form von Zahlungsmitteln zur
+    Verfügung, wenn die Erzeugnisse verkauft und die entsprechenden Kundenrechnungen beglichen wurden.
+    \cite[S.~194]{grethler_schmitt_2019_liquiditaetsgrade}
+\end{itemize}
+
+Tabelle~\ref{tab: a350-liquiditaetsgrade} zeigt für beide Szenarien die Berechnung der
+Liquiditätsgrade zum 30.~September 2026 anhand der Bilanzposten aus Tabelle~\ref{tab: a350-bilanzszenarien}.
+
+\par\addvspace{\intextsep}
 \input{../resources/tables/a350_liquiditaetsgrade}
+\par\addvspace{\intextsep}
+
+Wie Tabelle~\ref{tab: a350-liquiditaetsgrade} zeigt, sinkt die Liquidität ersten Grades durch die verspätete
+Auslieferung des A350-1000 von 12,33\,\% auf 11,88\,\%. Die Liquidität zweiten Grades verringert sich
+ebenfalls um rund 0,45~Prozentpunkte von 19,72\,\% auf 19,27\,\%. Die Liquidität dritten Grades sinkt
+hingegen von 97,19\,\% auf 96,97\,\%. Der geringere Rückgang lässt sich dadurch erklären, dass die weiterhin
+in den Vorräten gebundenen 150~Millionen Euro bei der Berechnung berücksichtigt werden. Diese stehen
+\ac{Airbus} jedoch trotz ihrer Berücksichtigung in der Kennzahl nicht zur Begleichung weiterer
+Lieferantenrechnungen zur Verfügung.
+
+Obwohl sich die Liquiditätsgrade durch die Verschiebung einer einzelnen Flugzeugauslieferung um weniger als
+einen halben Prozentpunkt verändern, stehen \ac{Airbus} im betrachteten Beispiel für einen Zeitraum von
+122~Tagen 300~Millionen Euro weniger an Zahlungsmitteln zur Verfügung als ursprünglich geplant. Verschieben
+sich mehrere Auslieferungen innerhalb desselben Zeitraums, kann sich dieser Effekt entsprechend verstärken.
+
+Ob daraus ein Liquiditätsengpass entsteht, lässt sich anhand der drei Liquiditätsgrade allein nicht
+beurteilen. Entscheidend ist, welche weiteren Ein- und Auszahlungen bis zum Eingang der verzögerten
+Kundenzahlung anfallen \cite[S.~17]{schmidt_2023_liquiditaetsplanung}.
+
+Wird beispielsweise am 10.~Dezember eine Lieferantenrechnung für die Bauteile eines weiteren Flugzeugs
+fällig, hätte \ac{Airbus} bei planmäßiger Auslieferung des A350-1000 bereits seit August auf die
+Kundenzahlung zurückgreifen können. Durch die Verschiebung der Auslieferung auf den \mbox{15.~Dezember}
+muss \ac{Airbus} diese Rechnung jedoch fünf Tage vor dem erwarteten Zahlungseingang aus anderen verfügbaren
+Mitteln begleichen.
+
+Für die Liquiditätsplanung ist es daher von Bedeutung, frühzeitig abschätzen zu können, zu welchem Zeitpunkt
+\ac{Airbus} welche Beträge an welche Lieferanten für die jeweiligen Beschaffungsvorgänge zahlen muss. Anhand
+der in Abschnitt~\ref{subsec: beschaffungsprozess-und-datenstruktur} beschriebenen Daten lassen sich die
+Zahlungstermine und Beträge bereits vorliegender Rechnungen bestimmen. Darüber hinaus können historische
+Lieferantenzahlungen als Grundlage dienen, um die Höhe und die zeitliche Verteilung zukünftiger Auszahlungen
+abzuschätzen \cite[S.~10, 13]{schmidt_2023_liquiditaetsplanung}.
+
+Eine Prognose der Lieferantenzahlungen kann somit dazu beitragen, den voraussichtlichen Mittelbedarf den
+erwarteten Zahlungseingängen und den vorhandenen Zahlungsmitteln gegenüberzustellen, um mögliche
+Liquiditätsengpässe frühzeitig zu erkennen \cite[S.~1]{schmidt_2023_liquiditaetsplanung}.
